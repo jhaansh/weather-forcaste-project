@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #4facfe,
+        #00f2fe
+    );
+
+    overflow:hidden;
+}
+
+.container{
+    width:400px;
+}
+
+.search-box{
+    display:flex;
+    gap:12px;
+}
+
+.search-box input{
+    flex:1;
+    padding:16px;
+    border:none;
+    outline:none;
+    border-radius:50px;
+    font-size:16px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.search-box button{
+    width:60px;
+    height:60px;
+
+    border:none;
+    border-radius:50%;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+}
+
+.search-box button:hover{
+    transform:scale(1.1);
+}
+
+.weather-card{
+
+    margin-top:25px;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,0.1);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:
+        0 8px 32px rgba(0,0,0,.2);
+
+    color:white;
+
+    text-align:center;
+
+    display:none;
+
+    animation:fade .5s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.weather-icon{
+    font-size:90px;
+}
+
+#city-name{
+    margin-top:10px;
+    font-size:28px;
+}
+
+.temp{
+    font-size:55px;
+    font-weight:600;
+    margin:15px 0;
+}
+
+.condition{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.extra{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.box{
+    background:rgba(255,255,255,0.15);
+
+    padding:20px;
+
+    border-radius:15px;
+
+    transition:.3s;
+}
+
+.box:hover{
+    transform:translateY(-5px);
+}
+
+.box i{
+    font-size:22px;
+    margin-bottom:10px;
+    display:block;
+}
+
+.box span{
+    font-size:15px;
+}

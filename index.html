@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather App</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="city"
+            placeholder="Enter city name">
+
+        <button onclick="getWeather()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+    </div>
+
+    <div class="weather-card" id="weather-card">
+
+        <div class="weather-icon" id="icon">☀️</div>
+
+        <h2 id="city-name"></h2>
+
+        <div class="temp" id="temp"></div>
+
+        <div class="condition" id="condition"></div>
+
+        <div class="extra">
+            <div class="box">
+                <i class="fa-solid fa-temperature-three-quarters"></i>
+                <span id="feels"></span>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-droplet"></i>
+                <span id="humidity"></span>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-wind"></i>
+                <span id="wind"></span>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-gauge"></i>
+                <span id="pressure"></span>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
